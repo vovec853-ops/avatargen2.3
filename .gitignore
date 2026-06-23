@@ -1,0 +1,29 @@
+# Output files
+/output/
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Logs
+/logs/
+*.log
+
+# Test artifacts
+*.test
+*.out
+coverage.html
+coverage.out
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Dependencies (vendored)
+/vendor/
